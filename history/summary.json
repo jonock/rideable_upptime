@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.rideable.ch.ico",
     "slug": "rideable-ch",
     "status": "down",
-    "uptime": "50.91%",
+    "uptime": "50.86%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 570,
-    "timeDay": 350,
-    "timeWeek": 424,
-    "timeMonth": 382,
+    "timeDay": 348,
+    "timeWeek": 389,
+    "timeMonth": 381,
     "timeYear": 580,
     "dailyMinutesDown": {
-      "2026-12-09": 525,
+      "2026-12-10": 734,
+      "2026-12-09": 1440,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -379,8 +380,7 @@
       "2025-12-14": 1440,
       "2025-12-13": 1440,
       "2025-12-12": 1440,
-      "2025-12-11": 1440,
-      "2025-12-10": 1440
+      "2025-12-11": 1440
     }
   },
   {
@@ -395,9 +395,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "98.17%",
     "time": 1976,
-    "timeDay": 2442,
-    "timeWeek": 2995,
-    "timeMonth": 2868,
+    "timeDay": 2195,
+    "timeWeek": 2846,
+    "timeMonth": 2869,
     "timeYear": 1913,
     "dailyMinutesDown": {
       "2026-07-25": 61,
